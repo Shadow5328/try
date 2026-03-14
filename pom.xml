@@ -1,0 +1,11 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.coreinventory</groupId>
+    <artifactId>coreinventory</artifactId>
+    <version>1.0.1</version>
+    <packaging>pom</packaging>
+    <name>CoreInventory Build Wrapper</name>
+    <description>Offline-safe root build wrapper for environments without Maven Central access</description>
+</project>
