@@ -1,0 +1,19 @@
+* { box-sizing: border-box; font-family: Arial, sans-serif; }
+body { margin: 0; background: #f4f6fb; color: #1d2433; }
+.container { display: flex; min-height: 100vh; }
+.sidebar { width: 240px; background: #1d2433; color: #fff; padding: 16px; }
+.sidebar h2 { margin-top: 0; }
+.sidebar a { display: block; color: #cfd6ea; text-decoration: none; padding: 10px 8px; border-radius: 6px; }
+.sidebar a:hover { background: #2a344b; }
+.main { flex: 1; padding: 20px; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(180px,1fr)); gap: 12px; }
+.card { background: #fff; border-radius: 8px; padding: 16px; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+.table-wrap { overflow-x: auto; background: #fff; border-radius: 8px; padding: 12px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border-bottom: 1px solid #edf0f6; text-align: left; padding: 10px; }
+form { display: grid; gap: 10px; max-width: 500px; }
+input, button, select { padding: 10px; border-radius: 6px; border: 1px solid #ccd4e4; }
+button { background: #2463eb; color: #fff; cursor: pointer; border: 0; }
+.auth-page { display: grid; place-items: center; min-height: 100vh; }
+.auth-card { background:#fff; padding:20px; border-radius:10px; width:min(420px,90vw); box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+@media (max-width: 900px) {.container {flex-direction:column;} .sidebar{width:100%;display:flex;overflow:auto;gap:6px;}}
